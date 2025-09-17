@@ -1,0 +1,58 @@
+﻿@model LecturerClaimSystem.Models.Claim
+
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5">
+    <h2>Submit a claim (Lecturer)</h2>
+
+    <form>
+        <div class="form-group">
+            <label>Lecturer Name</label>
+            <input type="text" class="form-control" placeholder="Enter your name" />
+        </div>
+
+        <div class="form-group">
+            <label>Month</label>
+            <input type="month" class="form-control" />
+        </div>
+
+        <div class="form-group">
+            <label>Hours Worked</label>
+            <input type="number" class="form-control" placeholder="Enter hours worked" />
+        </div>
+
+        <div class="form-group">
+            <label>Hourly Rate</label>
+            <input type="number" class="form-control" placeholder="Enter hourly rate" step="0.01" />
+        </div>
+
+        <div class="form-group">
+            <label>Total Amount</label>
+            <input type="number" class="form-control" placeholder="Calculated amount" disabled />
+        </div>
+
+        <div class="form-group">
+            <label>Description</label>
+            <textarea class="form-control" placeholder="Brief description of the claim"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label>Supporting Document</label>
+            <input type="file" class="form-control" />
+        </div>
+
+        <div class="form-group">
+            <label>Status</label>
+            <input type="text" class="form-control" value="Submitted" disabled />
+        </div>
+
+        <div class="form-group">
+            <label>Created At</label>
+            <input type="text" class="form-control" value="@DateTime.Now.ToString("yyyy-MM-dd HH:mm")" disabled />
+        </div>
+
+        <button type="submit" class="btn btn-primary">Submit Claim</button>
+    </form>
+</div>
